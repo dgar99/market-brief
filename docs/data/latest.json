@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:48:46+09:00",
+  "generated_at": "2026-11-29T12:51:34+09:00",
   "indices": [
     {
       "name": "코스피",
@@ -58,10 +58,10 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 104.01399993896484,
+      "price": 104.01000213623047,
       "prev": 103.66999816894531,
-      "change": 0.34400177001953125,
-      "change_pct": 0.33182384112608015,
+      "change": 0.34000396728515625,
+      "change_pct": 0.32796756370253854,
       "unit": ""
     },
     {
@@ -76,10 +76,10 @@
     {
       "name": "금",
       "symbol": "GC=F",
-      "price": 3668.5,
+      "price": 3639.60009765625,
       "prev": 3535.800048828125,
-      "change": 132.699951171875,
-      "change_pct": 3.7530388975433135,
+      "change": 103.800048828125,
+      "change_pct": 2.9356877480254457,
       "unit": "USD"
     }
   ],
@@ -209,146 +209,146 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 59947.62109375,
-      "usd_change_pct": -0.9043597948839277,
-      "krw": 81462000.0,
-      "krw_change_pct": 0.27326439999999996
+      "usd": 59266.01953125,
+      "usd_change_pct": -1.0028193650820372,
+      "krw": 80647000.0,
+      "krw_change_pct": -0.18317965
     },
     {
       "name": "Ethereum",
-      "usd": 1661.97998046875,
-      "usd_change_pct": -1.5264088674792768,
-      "krw": 2257000.0,
-      "krw_change_pct": 0.0
+      "usd": 1643.0,
+      "usd_change_pct": -1.0886421214507134,
+      "krw": 2236000.0,
+      "krw_change_pct": -0.26761820000000003
     }
   ],
   "crypto_indicators": {
     "fear_greed": {
-      "value": 10,
+      "value": 11,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 57.83,
-    "eth_dominance": 9.74
+    "btc_dominance": 57.71,
+    "eth_dominance": 9.72
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "“눈물 날 정도로 속상했다”…성시경, 쌈디와 절교했던 충격적 이유",
-        "url": "https://www.mk.co.kr/news/culture/12220669",
-        "published": "Sat, 28 Nov 2026 10:47:24 +09:00"
+        "title": "“인간 서주현 찾아”…서현, 부상 딛고 클래식 협연 도전한 이유",
+        "url": "https://www.mk.co.kr/news/culture/12220823",
+        "published": "Sun, 29 Nov 2026 09:05:41 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "16년째 쉬고 있는 이유 있었네…‘수백억 대박’ 원빈의 재테크 안목",
-        "url": "https://www.mk.co.kr/news/culture/12220658",
-        "published": "Sat, 28 Nov 2026 10:20:32 +09:00"
+        "title": "“교황님, 제발 와 주소서”…범도민 서명운동까지 나선 제주 무슨 일?",
+        "url": "https://www.mk.co.kr/news/culture/12220816",
+        "published": "Sun, 29 Nov 2026 08:52:13 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "일어서는 순간 눈앞이 ‘캄캄’…문근영·육성재도 못 피한 ‘이 질환’ [헬스타클럽]",
-        "url": "https://www.mk.co.kr/news/culture/12219865",
-        "published": "Sat, 28 Nov 2026 09:11:02 +09:00"
+        "title": "“나폴레옹은 암환자”...현대 법의학자, 역사 속 인물들을 부검했다고? [Book]",
+        "url": "https://www.mk.co.kr/news/culture/12220804",
+        "published": "Sun, 29 Nov 2026 06:05:26 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "GS, 동해 AI 데이터센터 착공…총 30조 투자",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447053",
-        "published": "2026-11-28 13:35:59"
+        "title": "국회, 내달 1일 본회의 순연…2일 예산안 처리 추진",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447090",
+        "published": "2026-11-29 12:40:54"
       },
       {
         "source": "연합인포맥스",
-        "title": "증권사 자본 3배 불었지만…기업금융보다 주식매매로 쏠렸다",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447052",
-        "published": "2026-11-28 10:56:56"
+        "title": "고가 대단지 아파트값, 3년 10개월 만에 최대 하락",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447089",
+        "published": "2026-11-29 12:07:44"
       },
       {
         "source": "연합인포맥스",
-        "title": "SK하이닉스, 자사주 매수 주문량 35만주→70만주 확대",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447051",
-        "published": "2026-11-28 10:40:03"
+        "title": "경총 &quot;민주당 특위안, 8년 아닌 4년 만에 65세 정년 적용&quot;",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447087",
+        "published": "2026-11-29 12:00:32"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "AI data center boom strains construction labor across the U.S.",
+        "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+        "published": "Sat, 28 Nov 2026 14:00:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+        "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+        "published": "Sat, 28 Nov 2026 14:34:51 GMT"
       },
       {
         "source": "CNBC Top News",
         "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
         "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
         "published": "Fri, 27 Nov 2026 22:00:57 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-        "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-        "published": "Fri, 27 Nov 2026 15:52:00 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-        "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-        "published": "Fri, 27 Nov 2026 13:21:56 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "비트코인, 6만달러 재돌파…변동성 장세 지속",
-        "url": "https://www.blockmedia.co.kr/archives/1171730?utm_source=general&utm_medium=rss",
-        "published": "Sat, 28 Nov 2026 04:09:41 +0000"
+        "title": "바이낸스, SK하이닉스 주식 토큰 배당금 재투자 지원",
+        "url": "https://www.blockmedia.co.kr/archives/1171873?utm_source=general&utm_medium=rss",
+        "published": "Sun, 29 Nov 2026 03:30:08 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "한·중·일·아세안, 국경 간 디지털결제 실무그룹 꾸린다(종합)",
-        "url": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss",
-        "published": "Sat, 28 Nov 2026 04:03:30 +0000"
+        "title": "바이낸스, 비트코인 7500개 SAFU서 회수…5억달러 USDC 투입",
+        "url": "https://www.blockmedia.co.kr/archives/1171871?utm_source=general&utm_medium=rss",
+        "published": "Sun, 29 Nov 2026 02:32:44 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "비탈릭, “설계도 공개 가능한 반도체 칩 개발해야”…하드웨어 지갑 해킹에 ‘오픈소스 반도체’ 강조",
-        "url": "https://www.blockmedia.co.kr/archives/1171408?utm_source=general&utm_medium=rss",
-        "published": "Sat, 28 Nov 2026 03:30:34 +0000"
+        "title": "지캐시 한 달 새 반토막…고점 대비 54% 하락",
+        "url": "https://www.blockmedia.co.kr/archives/1171869?utm_source=general&utm_medium=rss",
+        "published": "Sun, 29 Nov 2026 01:40:08 +0000"
       },
       {
         "source": "Cointelegraph",
         "title": "Here’s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 27 Nov 2026 22:12:51 +0000"
+        "published": "Sat, 28 Nov 2026 13:55:00 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-        "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 27 Nov 2026 21:15:29 +0000"
+        "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 28 Nov 2026 13:28:00 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
-        "url": "https://cointelegraph.com/markets/bitcoin-whales-pile-btc-despite-shrinking-profit-cushion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 27 Nov 2026 19:23:00 +0000"
+        "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+        "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 28 Nov 2026 10:31:00 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "아파트 매매 계약 칼같이 딱 14.9억 맞췄는데…“주담대는 왜 4억만?”",
-        "url": "https://www.mk.co.kr/news/realestate/12220683",
-        "published": "Sat, 28 Nov 2026 13:27:20 +09:00"
+        "title": "“중처법 걱정말고, 저한테 맡기세요”…건설현장 누비는 ‘피지컬 AI’ 살펴보니",
+        "url": "https://www.mk.co.kr/news/realestate/12220807",
+        "published": "Sun, 29 Nov 2026 07:01:00 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "16년째 쉬고 있는 이유 있었네…‘수백억 대박’ 원빈의 재테크 안목",
-        "url": "https://www.mk.co.kr/news/culture/12220658",
-        "published": "Sat, 28 Nov 2026 10:20:32 +09:00"
+        "title": "호수뷰로 매일 ‘전원의 로망’ … 노후 생활비 부담은 덜어낼 ‘이곳’",
+        "url": "https://www.mk.co.kr/news/realestate/12220236",
+        "published": "Sun, 29 Nov 2026 06:00:00 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“반도체 산단 옆 브랜드타운”…‘용인반도체클러스터 동일하이빌 파크밸리 2단지’ 내달 4일 견본주택 개관",
-        "url": "https://www.mk.co.kr/news/realestate/12220640",
-        "published": "Sat, 28 Nov 2026 09:14:20 +09:00"
+        "title": "“‘건설’ 하면 막노동만 떠올랐죠”…청년들 삼삼오오 모인 이곳, 어디길래",
+        "url": "https://www.mk.co.kr/news/realestate/12220773",
+        "published": "Sat, 28 Nov 2026 20:53:56 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“계약금 2억9천만원 날릴 순 없잖아요”…잔금 마련 실패 매수인, 위약금 5천만원 제안했지만",
-        "url": "https://www.mk.co.kr/news/realestate/12220636",
-        "published": "Sat, 28 Nov 2026 08:54:26 +09:00"
+        "title": "“서울에 아직 6억 이하 아파트가 있다고?”…실수요자 몰린 이곳",
+        "url": "https://www.mk.co.kr/news/realestate/12220767",
+        "published": "Sat, 28 Nov 2026 20:35:50 +09:00"
       }
     ]
   }
