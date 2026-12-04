@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-04T07:11:09+09:00",
+  "generated_at": "2026-12-04T20:35:52+09:00",
   "indices": [
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5348.85986328125,
-      "prev": 5284.580078125,
-      "change": 64.27978515625,
-      "change_pct": 1.2163650508832264,
+      "price": 5241.5498046875,
+      "prev": 5518.27001953125,
+      "change": -276.72021484375,
+      "change_pct": -5.014618963268058,
       "unit": "KRW"
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 732.2000122070312,
-      "prev": 731.719970703125,
-      "change": 0.48004150390625,
-      "change_pct": 0.0656045376819452,
+      "price": 711.3900146484375,
+      "prev": 756.1300048828125,
+      "change": -44.739990234375,
+      "change_pct": -5.916970619531088,
       "unit": "KRW"
     },
     {
@@ -40,46 +40,46 @@
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 18.459999084472656,
-      "prev": 18.3799991607666,
-      "change": 0.07999992370605469,
-      "change_pct": 0.4352553175128547,
+      "price": 20.190000534057617,
+      "prev": 18.459999084472656,
+      "change": 1.730001449584961,
+      "change_pct": 9.37162261855216,
       "unit": ""
     },
     {
       "name": "미국 10Y",
       "symbol": "^TNX",
-      "price": 5.075999736785889,
+      "price": 5.076000213623047,
       "prev": 5.076000213623047,
-      "change": -4.76837158203125e-07,
-      "change_pct": -9.39395465199907e-06,
+      "change": 0.0,
+      "change_pct": 0.0,
       "unit": "%"
     },
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.0459976196289,
-      "prev": 104.83999633789062,
-      "change": 0.20600128173828125,
-      "change_pct": 0.19649111878481587,
+      "price": 105.23100280761719,
+      "prev": 105.04000091552734,
+      "change": 0.19100189208984375,
+      "change_pct": 0.18183729096065654,
       "unit": ""
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 84.37000274658203,
-      "prev": 86.98999786376953,
-      "change": -2.6199951171875,
-      "change_pct": -3.0118349023189275,
+      "price": 82.7300033569336,
+      "prev": 84.36000061035156,
+      "change": -1.6299972534179688,
+      "change_pct": -1.9321920834812756,
       "unit": "USD"
     },
     {
       "name": "금",
       "symbol": "GC=F",
-      "price": 3758.800048828125,
-      "prev": 3679.5,
-      "change": 79.300048828125,
-      "change_pct": 2.155185455309825,
+      "price": 3675.699951171875,
+      "prev": 3770.89990234375,
+      "change": -95.199951171875,
+      "change_pct": -2.5245950207457057,
       "unit": "USD"
     }
   ],
@@ -87,72 +87,72 @@
     {
       "name": "USD/KRW",
       "symbol": "KRW=X",
-      "price": 1319.280029296875,
-      "prev": 1327.47998046875,
-      "change": -8.199951171875,
-      "change_pct": -0.6177080854341391
+      "price": 1321.5999755859375,
+      "prev": 1325.5799560546875,
+      "change": -3.97998046875,
+      "change_pct": -0.3002444666254296
     },
     {
       "name": "JPY/KRW",
       "symbol": "JPYKRW=X",
-      "price": 8.17199993133545,
-      "prev": 8.260234832763672,
-      "change": -0.08823490142822266,
-      "change_pct": -1.0681887768885794
+      "price": 8.180999755859375,
+      "prev": 8.252506256103516,
+      "change": -0.07150650024414062,
+      "change_pct": -0.866482230065015
     },
     {
       "name": "EUR/KRW",
       "symbol": "EURKRW=X",
-      "price": 1424.300048828125,
-      "prev": 1439.8800048828125,
-      "change": -15.5799560546875,
-      "change_pct": -1.08203155831416
+      "price": 1426.5999755859375,
+      "prev": 1436.6099853515625,
+      "change": -10.010009765625,
+      "change_pct": -0.6967799101838613
     }
   ],
   "stocks_kr": [
     {
       "name": "삼성전자",
       "symbol": "005930.KS",
-      "price": 201000.0,
-      "prev": 195500.0,
-      "change": 5500.0,
-      "change_pct": 2.813299232736573,
+      "price": 188800.0,
+      "prev": 201000.0,
+      "change": -12200.0,
+      "change_pct": -6.069651741293533,
       "currency": "KRW"
     },
     {
       "name": "SK하이닉스",
       "symbol": "000660.KS",
-      "price": 1337000.0,
-      "prev": 1291000.0,
-      "change": 46000.0,
-      "change_pct": 3.5631293570875293,
+      "price": 1253000.0,
+      "prev": 1337000.0,
+      "change": -84000.0,
+      "change_pct": -6.282722513089005,
       "currency": "KRW"
     },
     {
       "name": "두산에너빌리티",
       "symbol": "034020.KS",
-      "price": 54700.0,
-      "prev": 48700.0,
-      "change": 6000.0,
-      "change_pct": 12.320328542094455,
+      "price": 49500.0,
+      "prev": 54700.0,
+      "change": -5200.0,
+      "change_pct": -9.506398537477148,
       "currency": "KRW"
     },
     {
       "name": "파마리서치",
       "symbol": "214450.KQ",
-      "price": 273000.0,
-      "prev": 269000.0,
-      "change": 4000.0,
-      "change_pct": 1.486988847583643,
+      "price": 254500.0,
+      "prev": 273000.0,
+      "change": -18500.0,
+      "change_pct": -6.7765567765567765,
       "currency": "KRW"
     },
     {
       "name": "한화에어로스페이스",
       "symbol": "012450.KS",
-      "price": 751000.0,
-      "prev": 695000.0,
-      "change": 56000.0,
-      "change_pct": 8.057553956834532,
+      "price": 721000.0,
+      "prev": 751000.0,
+      "change": -30000.0,
+      "change_pct": -3.9946737683089215,
       "currency": "KRW"
     }
   ],
@@ -209,64 +209,70 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 53484.58984375,
-      "usd_change_pct": -9.144871675941257,
-      "krw": 72967000.0,
-      "krw_change_pct": -8.29259096
+      "usd": 51122.76171875,
+      "usd_change_pct": -3.104816629978941,
+      "krw": 69853000.0,
+      "krw_change_pct": -2.8753771500000003
     },
     {
       "name": "Ethereum",
-      "usd": 1635.9100341796875,
-      "usd_change_pct": -0.5535703764343861,
-      "krw": 2231000.0,
-      "krw_change_pct": 0.31474820000000003
+      "usd": 1566.3499755859375,
+      "usd_change_pct": -2.768853362479477,
+      "krw": 2138000.0,
+      "krw_change_pct": -2.59681093
     }
   ],
   "crypto_indicators": {
     "fear_greed": {
-      "value": 13,
+      "value": 6,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 55.55,
-    "eth_dominance": 10.31
+    "btc_dominance": 55.87,
+    "eth_dominance": 10.41
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "서울대 수학과 박사과정 밟다 ‘무릎 탁!’ … 출가 30년 만에 찾은 답은",
-        "url": "https://www.mk.co.kr/news/culture/12225603",
-        "published": "Fri, 04 Dec 2026 05:30:00 +09:00"
+        "title": "[MBN] 기억 흐려져도 사랑은 남아…모녀의 노래",
+        "url": "https://www.mk.co.kr/news/culture/12226395",
+        "published": "Fri, 04 Dec 2026 17:38:08 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "“저 누나 좋아요” 코엑스서 공개고백…불법웹툰 판치면 제2의 김재원 없다는데",
-        "url": "https://www.mk.co.kr/news/it/12225560",
-        "published": "Thu, 03 Dec 2026 19:51:35 +09:00"
+        "title": "[MBN] 여성들의 말 못 할 고민, 수다로 푼다",
+        "url": "https://www.mk.co.kr/news/culture/12226394",
+        "published": "Fri, 04 Dec 2026 17:38:08 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "'나는 누구인가' 화두 10년 천착 … 화가로 돌아온 검찰총장 채동욱",
-        "url": "https://www.mk.co.kr/news/culture/12225380",
-        "published": "Thu, 03 Dec 2026 17:28:32 +09:00"
+        "title": "[김유태 기자의 책에 대한 책] \"머리나 심장이 아닌 온몸으로 밀고 나가라\"",
+        "url": "https://www.mk.co.kr/news/culture/12226314",
+        "published": "Fri, 04 Dec 2026 16:42:46 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "[오늘 재경부 등 경제부처 일정]",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447994",
-        "published": "2026-12-04 07:00:07"
+        "title": "쿠팡이츠, 한집배달 이용료 최대 1천490원으로 조정한다",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448139",
+        "published": "2026-12-04 19:31:25"
       },
       {
         "source": "연합인포맥스",
-        "title": "&quot;테슬라-스페이스X, 성탄절 전 초대형 합병 발표 목표&quot;",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447993",
-        "published": "2026-12-04 06:47:46"
+        "title": "[亞증시-종합] 오픈AI 쇼크에 일제히 급락",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448138",
+        "published": "2026-12-04 19:16:26"
       },
       {
         "source": "연합인포맥스",
-        "title": "[뉴욕증시] 엔비디아만 비켜간 반도체 훈풍…필리 4% 급등",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447992",
-        "published": "2026-12-04 06:30:42"
+        "title": "IRS 금리 하락…주가 급락에 연동",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448137",
+        "published": "2026-12-04 19:02:41"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "The big November jobs report will be released Friday. Here's what to expect",
+        "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+        "published": "Thu, 03 Dec 2026 21:28:10 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -276,79 +282,73 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-        "published": "Thu, 03 Dec 2026 21:13:49 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-        "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-        "published": "Thu, 03 Dec 2026 20:49:14 GMT"
+        "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+        "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+        "published": "Fri, 04 Dec 2026 11:00:01 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "비트코인 720만개 ‘양자컴퓨터 위협’ 노출…전체 유통량의 3분의 1(종합)",
-        "url": "https://www.blockmedia.co.kr/archives/1174267?utm_source=general&utm_medium=rss",
-        "published": "Thu, 03 Dec 2026 22:00:22 +0000"
+        "title": "리플 CEO “2028년은 너무 늦다”…XRPL 양자내성암호 전환 앞당긴다",
+        "url": "https://www.blockmedia.co.kr/archives/1174527?utm_source=general&utm_medium=rss",
+        "published": "Fri, 04 Dec 2026 11:03:53 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "[뉴욕 금·채권·달러] 금리 인상 전망에 달러·국채금리 상승…금값도 2%↑",
-        "url": "https://www.blockmedia.co.kr/archives/1174271?utm_source=general&utm_medium=rss",
-        "published": "Thu, 03 Dec 2026 21:51:59 +0000"
+        "title": "17년 버틴 비트코인 고래들이 움직인다…’RSA 보안 위협’ 미리 알았나",
+        "url": "https://www.blockmedia.co.kr/archives/1174420?utm_source=general&utm_medium=rss",
+        "published": "Fri, 04 Dec 2026 10:30:59 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "JP모건, 비트코인·금 반등 가능성 주목…“매도 압력 완화”",
-        "url": "https://www.blockmedia.co.kr/archives/1174254?utm_source=general&utm_medium=rss",
-        "published": "Thu, 03 Dec 2026 21:43:34 +0000"
+        "title": "[퇴근길시황] ‘오픈AI 쇼크’ 코스피 5% 급락⋯비트코인 5만달러 위태·ETF 8.7억달러 이탈",
+        "url": "https://www.blockmedia.co.kr/archives/1174616?utm_source=general&utm_medium=rss",
+        "published": "Fri, 04 Dec 2026 09:00:31 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 03 Dec 2026 21:58:24 +0000"
+        "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 04 Dec 2026 10:54:21 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
-        "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 03 Dec 2026 21:09:19 +0000"
+        "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+        "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 04 Dec 2026 09:40:24 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
-        "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 03 Dec 2026 20:19:09 +0000"
+        "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+        "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 04 Dec 2026 07:52:32 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "용산·약수·이수 핵심지에도 ‘도공복’ … 들어가기 전에 반드시 확인해야 할 네가지",
-        "url": "https://www.mk.co.kr/news/realestate/12225345",
-        "published": "Fri, 04 Dec 2026 05:30:00 +09:00"
+        "title": "올 재건축 최대어 '반포124' … 분양가 평당 9768만원 확정",
+        "url": "https://www.mk.co.kr/news/realestate/12226499",
+        "published": "Fri, 04 Dec 2026 19:22:11 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“로또 1등 1801명 쏟아진다?” … 한강뷰 ‘반포 대장주’ 등장 시선집중",
-        "url": "https://www.mk.co.kr/news/realestate/12225346",
-        "published": "Fri, 04 Dec 2026 05:00:00 +09:00"
+        "title": "평당 1억원에서 딱 232만원 모자라…분상제 역대 최고가 찍은 반포 이 아파트",
+        "url": "https://www.mk.co.kr/news/realestate/12226482",
+        "published": "Fri, 04 Dec 2026 18:48:31 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "1년10개월만에…서울 집값 떨어졌다",
-        "url": "https://www.mk.co.kr/news/realestate/12225496",
-        "published": "Thu, 03 Dec 2026 17:46:04 +09:00"
+        "title": "반도체벨트~강남 잇는 광역철도 신설 … 성남·용인 집값 '호재'",
+        "url": "https://www.mk.co.kr/news/realestate/12226445",
+        "published": "Fri, 04 Dec 2026 17:46:07 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "AI인프라 힘주는 SK에코플랜트",
-        "url": "https://www.mk.co.kr/news/realestate/12225404",
-        "published": "Thu, 03 Dec 2026 17:30:19 +09:00"
+        "title": "‘평당 1억’ 육박 반포124 분양가 확정…그래도 30억 로또",
+        "url": "https://www.mk.co.kr/news/realestate/12226340",
+        "published": "Fri, 04 Dec 2026 17:09:21 +09:00"
       }
     ]
   }
