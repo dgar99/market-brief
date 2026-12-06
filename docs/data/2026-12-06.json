@@ -1,0 +1,355 @@
+{
+  "generated_at": "2026-12-06T13:07:13+09:00",
+  "indices": [
+    {
+      "name": "코스피",
+      "symbol": "^KS11",
+      "price": 5241.5498046875,
+      "prev": 5518.27001953125,
+      "change": -276.72021484375,
+      "change_pct": -5.014618963268058,
+      "unit": "KRW"
+    },
+    {
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "price": 711.3900146484375,
+      "prev": 756.1300048828125,
+      "change": -44.739990234375,
+      "change_pct": -5.916970619531088,
+      "unit": "KRW"
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "price": 24186.779296875,
+      "prev": 24773.01953125,
+      "change": -586.240234375,
+      "change_pct": -2.366446422227559,
+      "unit": "USD"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7297.06982421875,
+      "prev": 7405.97998046875,
+      "change": -108.91015625,
+      "change_pct": -1.470570492186325,
+      "unit": "USD"
+    },
+    {
+      "name": "VIX",
+      "symbol": "^VIX",
+      "price": 21.670000076293945,
+      "prev": 18.459999084472656,
+      "change": 3.210000991821289,
+      "change_pct": 17.388955314311648,
+      "unit": ""
+    },
+    {
+      "name": "미국 10Y",
+      "symbol": "^TNX",
+      "price": 5.021999835968018,
+      "prev": 5.076000213623047,
+      "change": -0.0540003776550293,
+      "change_pct": -1.0638371824749386,
+      "unit": "%"
+    },
+    {
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "price": 104.9000015258789,
+      "prev": 105.04000091552734,
+      "change": -0.1399993896484375,
+      "change_pct": -0.13328197679760526,
+      "unit": ""
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "price": 83.1500015258789,
+      "prev": 84.36000061035156,
+      "change": -1.2099990844726562,
+      "change_pct": -1.4343279702681522,
+      "unit": "USD"
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "price": 3783.300048828125,
+      "prev": 3770.89990234375,
+      "change": 12.400146484375,
+      "change_pct": 0.3288378584822117,
+      "unit": "USD"
+    }
+  ],
+  "fx": [
+    {
+      "name": "USD/KRW",
+      "symbol": "KRW=X",
+      "price": 1322.699951171875,
+      "prev": 1316.3900146484375,
+      "change": 6.3099365234375,
+      "change_pct": 0.4793364013113292
+    },
+    {
+      "name": "JPY/KRW",
+      "symbol": "JPYKRW=X",
+      "price": 8.180405616760254,
+      "prev": 8.252506256103516,
+      "change": -0.07210063934326172,
+      "change_pct": -0.873681728989135
+    },
+    {
+      "name": "EUR/KRW",
+      "symbol": "EURKRW=X",
+      "price": 1425.7900390625,
+      "prev": 1436.6099853515625,
+      "change": -10.8199462890625,
+      "change_pct": -0.7531582266160205
+    }
+  ],
+  "stocks_kr": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "price": 188800.0,
+      "prev": 201000.0,
+      "change": -12200.0,
+      "change_pct": -6.069651741293533,
+      "currency": "KRW"
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "price": 1253000.0,
+      "prev": 1337000.0,
+      "change": -84000.0,
+      "change_pct": -6.282722513089005,
+      "currency": "KRW"
+    },
+    {
+      "name": "두산에너빌리티",
+      "symbol": "034020.KS",
+      "price": 49500.0,
+      "prev": 54700.0,
+      "change": -5200.0,
+      "change_pct": -9.506398537477148,
+      "currency": "KRW"
+    },
+    {
+      "name": "파마리서치",
+      "symbol": "214450.KQ",
+      "price": 254500.0,
+      "prev": 273000.0,
+      "change": -18500.0,
+      "change_pct": -6.7765567765567765,
+      "currency": "KRW"
+    },
+    {
+      "name": "한화에어로스페이스",
+      "symbol": "012450.KS",
+      "price": 721000.0,
+      "prev": 751000.0,
+      "change": -30000.0,
+      "change_pct": -3.9946737683089215,
+      "currency": "KRW"
+    }
+  ],
+  "stocks_us": [
+    {
+      "name": "Google (Alphabet)",
+      "symbol": "GOOGL",
+      "price": 285.3900146484375,
+      "prev": 291.7099914550781,
+      "change": -6.319976806640625,
+      "change_pct": -2.1665273702542582,
+      "currency": "USD"
+    },
+    {
+      "name": "Meta",
+      "symbol": "META",
+      "price": 625.7000122070312,
+      "prev": 627.510009765625,
+      "change": -1.80999755859375,
+      "change_pct": -0.2884412249088718,
+      "currency": "USD"
+    },
+    {
+      "name": "Tesla",
+      "symbol": "TSLA",
+      "price": 410.6499938964844,
+      "prev": 424.760009765625,
+      "change": -14.110015869140625,
+      "change_pct": -3.321879542503608,
+      "currency": "USD"
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "price": 138.80999755859375,
+      "prev": 150.57000732421875,
+      "change": -11.760009765625,
+      "change_pct": -7.810326886882894,
+      "currency": "USD"
+    },
+    {
+      "name": "Micron",
+      "symbol": "MU",
+      "price": 727.0800170898438,
+      "prev": 761.0999755859375,
+      "change": -34.01995849609375,
+      "change_pct": -4.469840965361124,
+      "currency": "USD"
+    }
+  ],
+  "stocks_unlisted": [
+    "X-energy (비상장)"
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "usd": 44139.8203125,
+      "usd_change_pct": -2.68631991017353,
+      "krw": 61197000.0,
+      "krw_change_pct": 3.09988712
+    },
+    {
+      "name": "Ethereum",
+      "usd": 1392.800048828125,
+      "usd_change_pct": -1.3842382013995882,
+      "krw": 1928000.0,
+      "krw_change_pct": 5.1827605
+    }
+  ],
+  "crypto_indicators": {
+    "fear_greed": {
+      "value": 8,
+      "label": "Extreme Fear"
+    },
+    "btc_dominance": 53.06,
+    "eth_dominance": 10.16
+  },
+  "news": {
+    "general": [
+      {
+        "source": "매일경제 증권",
+        "title": "“위기 아니거든요?”…핑클, ‘촌스럽다’ 혹평·팬들 댓글에 보인 반응",
+        "url": "https://www.mk.co.kr/news/culture/12227053",
+        "published": "Sun, 06 Dec 2026 12:34:14 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "‘김치 사랑’ 미셸 박 스틸 美 대사, 구례 화엄사서 직접 김장",
+        "url": "https://www.mk.co.kr/news/culture/12227040",
+        "published": "Sun, 06 Dec 2026 11:25:10 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "‘연평균 매출 180억’ 홍진경도 주식은 쓴맛…“97% 손실, 10년째 못 팔아”",
+        "url": "https://www.mk.co.kr/news/culture/12227017",
+        "published": "Sun, 06 Dec 2026 10:39:48 +09:00"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "[뉴욕환시-주간] 日 개입 경계감 지속…FOMC·CPI 소화 후 촉각",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448214",
+        "published": "2026-12-06 13:02:02"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "[뉴욕채권-주간] 매파적 구석 있었던 고용보고서…FOMC의 선택은",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448213",
+        "published": "2026-12-06 13:00:51"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "보안주 엔키화이트햇 이번주 코스닥 입성…이나인페이는 해킹에 공모 차질",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448210",
+        "published": "2026-12-06 13:00:14"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+        "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "published": "Sat, 05 Dec 2026 12:00:01 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+        "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "published": "Sat, 05 Dec 2026 15:23:35 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "published": "Sat, 05 Dec 2026 16:58:33 GMT"
+      }
+    ],
+    "crypto": [
+      {
+        "source": "블록미디어",
+        "title": "[PQC 논란⑥] ‘카더라’가 불러온 패닉…오픈AI · 앤트로픽, 공동성명 내며 진화",
+        "url": "https://www.blockmedia.co.kr/archives/1175270?utm_source=general&utm_medium=rss",
+        "published": "Sun, 06 Dec 2026 00:16:56 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "8일 국회 정무위 법안소위⋯디지털자산법 논의 주목",
+        "url": "https://www.blockmedia.co.kr/archives/1175268?utm_source=general&utm_medium=rss",
+        "published": "Sat, 05 Dec 2026 23:14:10 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "톰 리 “2027년 주식·디지털자산 강장 전망… 20년 만의 6가지 호재 결합”(종합)",
+        "url": "https://www.blockmedia.co.kr/archives/1175262?utm_source=general&utm_medium=rss",
+        "published": "Sat, 05 Dec 2026 21:55:14 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Here’s what happened in crypto today",
+        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 05 Dec 2026 14:31:00 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 05 Dec 2026 14:23:00 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 05 Dec 2026 10:23:00 +0000"
+      }
+    ],
+    "realestate": [
+      {
+        "source": "매일경제 부동산",
+        "title": "내년 개포·은마 6000가구 이주 예고… 강남 전세시장 긴장",
+        "url": "https://www.mk.co.kr/news/realestate/12227050",
+        "published": "Sun, 06 Dec 2026 11:42:27 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "서울 건설 발전 이끈 13인, ‘서울특별시 건설상’ 수상",
+        "url": "https://www.mk.co.kr/news/realestate/12227048",
+        "published": "Sun, 06 Dec 2026 11:37:40 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "“자양동 양꼬치거리에 무슨 일?”…노포 주변 빌라값 두배 ‘껑충’",
+        "url": "https://www.mk.co.kr/news/realestate/12226939",
+        "published": "Sat, 05 Dec 2026 20:59:31 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "은평구 응암푸르지오 59.58㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12226904",
+        "published": "Sat, 05 Dec 2026 17:39:25 +09:00"
+      }
+    ]
+  }
+}
