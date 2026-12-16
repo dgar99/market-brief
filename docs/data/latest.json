@@ -1,85 +1,85 @@
 {
-  "generated_at": "2026-12-16T01:54:13+09:00",
+  "generated_at": "2026-12-16T19:14:27+09:00",
   "indices": [
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5131.240234375,
-      "prev": 5064.31982421875,
-      "change": 66.92041015625,
-      "change_pct": 1.3214096360230074,
+      "price": 5039.68994140625,
+      "prev": 5131.240234375,
+      "change": -91.55029296875,
+      "change_pct": -1.7841747567272317,
       "unit": "KRW"
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 734.1699829101562,
-      "prev": 707.8800048828125,
-      "change": 26.28997802734375,
-      "change_pct": 3.7139031821778863,
+      "price": 732.52001953125,
+      "prev": 734.1699829101562,
+      "change": -1.64996337890625,
+      "change_pct": -0.22473860513419594,
       "unit": "KRW"
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
-      "price": 23393.896484375,
-      "prev": 23308.75,
-      "change": 85.146484375,
-      "change_pct": 0.3652983723923419,
+      "price": 23308.75,
+      "prev": 23587.9609375,
+      "change": -279.2109375,
+      "change_pct": -1.1837010339291858,
       "unit": "USD"
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "price": 6962.64013671875,
-      "prev": 6984.580078125,
-      "change": -21.93994140625,
-      "change_pct": -0.3141196916757198,
+      "price": 6984.580078125,
+      "prev": 7066.169921875,
+      "change": -81.58984375,
+      "change_pct": -1.1546544259772094,
       "unit": "USD"
     },
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 24.690000534057617,
+      "price": 24.450000762939453,
       "prev": 24.610000610351562,
-      "change": 0.07999992370605469,
-      "change_pct": 0.3250707912311257,
+      "change": -0.15999984741210938,
+      "change_pct": -0.6501415824622514,
       "unit": ""
     },
     {
       "name": "미국 10Y",
       "symbol": "^TNX",
       "price": 4.859000205993652,
-      "prev": 4.859000205993652,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "prev": 4.882999897003174,
+      "change": -0.023999691009521484,
+      "change_pct": -0.4914948088418091,
       "unit": "%"
     },
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 105.86599731445312,
+      "price": 106.20899963378906,
       "prev": 105.91999816894531,
-      "change": -0.0540008544921875,
-      "change_pct": -0.05098268072668831,
+      "change": 0.28900146484375,
+      "change_pct": 0.27284881971276537,
       "unit": ""
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 75.86000061035156,
-      "prev": 77.5199966430664,
-      "change": -1.6599960327148438,
-      "change_pct": -2.1413778439105724,
+      "price": 76.45999908447266,
+      "prev": 76.08000183105469,
+      "change": 0.37999725341796875,
+      "change_pct": 0.49947061549998506,
       "unit": "USD"
     },
     {
       "name": "금",
       "symbol": "GC=F",
-      "price": 3714.39990234375,
-      "prev": 3689.60009765625,
-      "change": 24.7998046875,
-      "change_pct": 0.6721542723086336,
+      "price": 3684.39990234375,
+      "prev": 3738.10009765625,
+      "change": -53.7001953125,
+      "change_pct": -1.4365638669271983,
       "unit": "USD"
     }
   ],
@@ -87,72 +87,72 @@
     {
       "name": "USD/KRW",
       "symbol": "KRW=X",
-      "price": 1340.43994140625,
-      "prev": 1323.3199462890625,
-      "change": 17.1199951171875,
-      "change_pct": 1.29371548922817
+      "price": 1356.780029296875,
+      "prev": 1323.239990234375,
+      "change": 33.5400390625,
+      "change_pct": 2.534690555759225
     },
     {
       "name": "JPY/KRW",
       "symbol": "JPYKRW=X",
-      "price": 8.258000373840332,
-      "prev": 8.198271751403809,
-      "change": 0.05972862243652344,
-      "change_pct": 0.728551385556303
+      "price": 8.347999572753906,
+      "prev": 8.179365158081055,
+      "change": 0.16863441467285156,
+      "change_pct": 2.0617054186197326
     },
     {
       "name": "EUR/KRW",
       "symbol": "EURKRW=X",
-      "price": 1441.5,
-      "prev": 1382.2900390625,
-      "change": 59.2099609375,
-      "change_pct": 4.283468683436185
+      "price": 1454.0,
+      "prev": 1421.9599609375,
+      "change": 32.0400390625,
+      "change_pct": 2.253230747888004
     }
   ],
   "stocks_kr": [
     {
       "name": "삼성전자",
       "symbol": "005930.KS",
-      "price": 175500.0,
-      "prev": 175900.0,
-      "change": -400.0,
-      "change_pct": -0.22740193291642977,
+      "price": 174000.0,
+      "prev": 171700.0,
+      "change": 2300.0,
+      "change_pct": 1.3395457192778102,
       "currency": "KRW"
     },
     {
       "name": "SK하이닉스",
       "symbol": "000660.KS",
-      "price": 1191000.0,
-      "prev": 1165000.0,
-      "change": 26000.0,
-      "change_pct": 2.2317596566523603,
+      "price": 1176000.0,
+      "prev": 1155000.0,
+      "change": 21000.0,
+      "change_pct": 1.8181818181818181,
       "currency": "KRW"
     },
     {
       "name": "두산에너빌리티",
       "symbol": "034020.KS",
-      "price": 48600.0,
-      "prev": 47750.0,
-      "change": 850.0,
-      "change_pct": 1.780104712041885,
+      "price": 48300.0,
+      "prev": 47800.0,
+      "change": 500.0,
+      "change_pct": 1.0460251046025104,
       "currency": "KRW"
     },
     {
       "name": "파마리서치",
       "symbol": "214450.KQ",
-      "price": 256500.0,
-      "prev": 240000.0,
-      "change": 16500.0,
-      "change_pct": 6.875000000000001,
+      "price": 243500.0,
+      "prev": 249500.0,
+      "change": -6000.0,
+      "change_pct": -2.404809619238477,
       "currency": "KRW"
     },
     {
       "name": "한화에어로스페이스",
       "symbol": "012450.KS",
-      "price": 698000.0,
-      "prev": 700000.0,
-      "change": -2000.0,
-      "change_pct": -0.2857142857142857,
+      "price": 655000.0,
+      "prev": 675000.0,
+      "change": -20000.0,
+      "change_pct": -2.9629629629629632,
       "currency": "KRW"
     }
   ],
@@ -160,46 +160,46 @@
     {
       "name": "Google (Alphabet)",
       "symbol": "GOOGL",
-      "price": 266.3299865722656,
-      "prev": 266.5899963378906,
-      "change": -0.260009765625,
-      "change_pct": -0.09753170381361555,
+      "price": 266.5899963378906,
+      "prev": 268.8500061035156,
+      "change": -2.260009765625,
+      "change_pct": -0.8406210579570625,
       "currency": "USD"
     },
     {
       "name": "Meta",
       "symbol": "META",
-      "price": 673.1400146484375,
-      "prev": 659.1400146484375,
-      "change": 14.0,
-      "change_pct": 2.1239796839624607,
+      "price": 659.1400146484375,
+      "prev": 687.3400268554688,
+      "change": -28.20001220703125,
+      "change_pct": -4.102774624670745,
       "currency": "USD"
     },
     {
       "name": "Tesla",
       "symbol": "TSLA",
-      "price": 369.5899963378906,
-      "prev": 362.57000732421875,
-      "change": 7.019989013671875,
-      "change_pct": 1.9361747722818214,
+      "price": 362.57000732421875,
+      "prev": 349.1700134277344,
+      "change": 13.399993896484375,
+      "change_pct": 3.837670298471289,
       "currency": "USD"
     },
     {
       "name": "Nvidia",
       "symbol": "NVDA",
-      "price": 121.94950103759766,
-      "prev": 123.62000274658203,
-      "change": -1.670501708984375,
-      "change_pct": -1.3513199092940182,
+      "price": 123.62000274658203,
+      "prev": 127.52999877929688,
+      "change": -3.9099960327148438,
+      "change_pct": -3.0659421862627583,
       "currency": "USD"
     },
     {
       "name": "Micron",
       "symbol": "MU",
-      "price": 773.25,
-      "prev": 739.6500244140625,
-      "change": 33.5999755859375,
-      "change_pct": 4.542685659012152,
+      "price": 739.6500244140625,
+      "prev": 756.75,
+      "change": -17.0999755859375,
+      "change_pct": -2.259659806532871,
       "currency": "USD"
     }
   ],
@@ -209,146 +209,146 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 45050.87109375,
-      "usd_change_pct": -1.413166312485361,
-      "krw": 61258000.0,
-      "krw_change_pct": -0.75336584
+      "usd": 44044.69921875,
+      "usd_change_pct": -0.4288412094484239,
+      "krw": 60443000.0,
+      "krw_change_pct": 0.34364832
     },
     {
       "name": "Ethereum",
-      "usd": 1387.469970703125,
-      "usd_change_pct": 0.2915350538254534,
-      "krw": 1885000.0,
-      "krw_change_pct": 0.69444444
+      "usd": 1372.6700439453125,
+      "usd_change_pct": -0.5012404923532244,
+      "krw": 1886000.0,
+      "krw_change_pct": 0.42598508999999996
     }
   ],
   "crypto_indicators": {
     "fear_greed": {
-      "value": 5,
+      "value": 6,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 53.59,
-    "eth_dominance": 10.02
+    "btc_dominance": 53.08,
+    "eth_dominance": 10.05
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "지역 비하하고 친구 여친 성희롱?…유명작가 논란에 멈춰선 힐링웹툰",
-        "url": "https://www.mk.co.kr/news/it/12234981",
-        "published": "Tue, 15 Dec 2026 19:03:25 +09:00"
+        "title": "권상우·손태영 아들, ‘미국 명문’ 뉴욕대 합격…학비만 1억원 육박",
+        "url": "https://www.mk.co.kr/news/culture/12235950",
+        "published": "Wed, 16 Dec 2026 17:58:58 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "광화문광장에 들어선 ‘산타 마을’…루돌프 회전 목마 앞 아이들 ‘엄지 척’",
-        "url": "https://www.mk.co.kr/news/society/12234945",
-        "published": "Tue, 15 Dec 2026 17:46:47 +09:00"
+        "title": "이강식 작가, 문학저널 문학대상 수상",
+        "url": "https://www.mk.co.kr/news/culture/12235878",
+        "published": "Wed, 16 Dec 2026 17:33:44 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "[Editor’s View] 英 케임브리지사전이 선정한 올해의 단어 ‘휴먼Human’…인간이 할 수 있는 일은 무엇일까",
-        "url": "https://www.mk.co.kr/news/culture/12234860",
-        "published": "Tue, 15 Dec 2026 17:27:49 +09:00"
+        "title": "\"한국에 남은 시간 5년뿐 … 새 성장모델 설계해야\"",
+        "url": "https://www.mk.co.kr/news/culture/12235874",
+        "published": "Wed, 16 Dec 2026 17:32:25 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449744",
-        "published": "2026-12-16 00:55:29"
+        "title": "IRS 금리 전 구간 하락…外人 매수에 중단기 위주 강세",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449954",
+        "published": "2026-12-16 19:00:04"
       },
       {
         "source": "연합인포맥스",
-        "title": "미 국채가, 11월 PPI에도 무덤덤…약보합 등락",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449743",
-        "published": "2026-12-16 00:48:15"
+        "title": "[채권-마감] 8개월 만에 3.50% 하회한 국고 3년 금리…경기 둔화 우려",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449953",
+        "published": "2026-12-16 18:57:09"
       },
       {
         "source": "연합인포맥스",
-        "title": "美 11월 PPI 전달비 0.1% 하락…시장 전망치 상회(상보)",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449742",
-        "published": "2026-12-16 00:37:43"
+        "title": "[외환-마감] '블랙록 ETF 환전설' 속에 급등 후 숨고르기…1,350원 안팎",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449952",
+        "published": "2026-12-16 18:36:56"
       },
       {
         "source": "CNBC Top News",
-        "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-        "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-        "published": "Tue, 15 Dec 2026 15:45:12 GMT"
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+        "published": "Wed, 16 Dec 2026 07:25:17 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-        "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-        "published": "Tue, 15 Dec 2026 16:42:27 GMT"
+        "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+        "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+        "published": "Wed, 16 Dec 2026 10:08:15 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-        "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-        "published": "Tue, 15 Dec 2026 13:46:00 GMT"
+        "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+        "published": "Wed, 16 Dec 2026 10:12:03 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "비트코인 4만5000달러 하회⋯내년 초까지 반등 동력 약해",
-        "url": "https://www.blockmedia.co.kr/archives/1179482?utm_source=general&utm_medium=rss",
-        "published": "Tue, 15 Dec 2026 16:44:16 +0000"
+        "title": "[퇴근길시황] 코스피 5000선 사수⋯비트코인 4.4만달러 반등·ETF 나흘간 1조원 이탈",
+        "url": "https://www.blockmedia.co.kr/archives/1179888?utm_source=general&utm_medium=rss",
+        "published": "Wed, 16 Dec 2026 09:00:54 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "테슬라·엔비디아도 주 5일 24시간⋯코인베이스서 무기한선물 거래",
-        "url": "https://www.blockmedia.co.kr/archives/1179476?utm_source=general&utm_medium=rss",
-        "published": "Tue, 15 Dec 2026 16:26:46 +0000"
+        "title": "중국 연구자, 일반 컴퓨터로 타원곡선 이산로그 문제 푸는 알고리즘 제시",
+        "url": "https://www.blockmedia.co.kr/archives/1179771?utm_source=general&utm_medium=rss",
+        "published": "Wed, 16 Dec 2026 08:30:08 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "[속보] 비트코인 4만4000달러대 하락",
-        "url": "https://www.blockmedia.co.kr/archives/1179451?utm_source=general&utm_medium=rss",
-        "published": "Tue, 15 Dec 2026 15:16:57 +0000"
+        "title": "JP모건 “마이크로소프트 24% 급락은 과도…지금은 저가 매수 기회”",
+        "url": "https://www.blockmedia.co.kr/archives/1179836?utm_source=general&utm_medium=rss",
+        "published": "Wed, 16 Dec 2026 08:01:57 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 16 Dec 2026 08:43:09 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+        "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Wed, 16 Dec 2026 08:07:29 +0000"
       },
       {
         "source": "Cointelegraph",
         "title": "Here’s what happened in crypto today",
         "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 15 Dec 2026 13:46:23 +0000"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-        "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 15 Dec 2026 13:30:00 +0000"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
-        "url": "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Tue, 15 Dec 2026 13:17:47 +0000"
+        "published": "Wed, 16 Dec 2026 05:54:59 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "“시세 절반에 서초 입성”…아트팰리스 청약에 2257명 몰렸다",
-        "url": "https://www.mk.co.kr/news/realestate/12235071",
-        "published": "Tue, 15 Dec 2026 22:37:52 +09:00"
+        "title": "호반산업 건설안전관리 최고 등급",
+        "url": "https://www.mk.co.kr/news/realestate/12235796",
+        "published": "Wed, 16 Dec 2026 17:12:46 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "'서초 로또' 아트팰리스 1순위 24.5대1",
-        "url": "https://www.mk.co.kr/news/realestate/12234898",
-        "published": "Tue, 15 Dec 2026 17:39:18 +09:00"
+        "title": "총파업 예고한 LH노조… 공공주도 '닥공'도 암초",
+        "url": "https://www.mk.co.kr/news/realestate/12235794",
+        "published": "Wed, 16 Dec 2026 17:12:45 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "소형 많이 짓는 재개발 녹지규제 완화",
-        "url": "https://www.mk.co.kr/news/realestate/12234897",
-        "published": "Tue, 15 Dec 2026 17:39:17 +09:00"
+        "title": "\"재초환에 착공못해\" 거리 나온 재건축조합",
+        "url": "https://www.mk.co.kr/news/realestate/12235793",
+        "published": "Wed, 16 Dec 2026 17:12:44 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "입주민에 자산관리 서비스 … 현대건설, 신한금융과 협업",
-        "url": "https://www.mk.co.kr/news/realestate/12234896",
-        "published": "Tue, 15 Dec 2026 17:39:17 +09:00"
+        "title": "서울 토허구역 실거주 확인… 내년 5월부터 휴대전화로",
+        "url": "https://www.mk.co.kr/news/realestate/12235792",
+        "published": "Wed, 16 Dec 2026 17:12:44 +09:00"
       }
     ]
   }
