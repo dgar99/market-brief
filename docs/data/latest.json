@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-20T11:04:10+09:00",
+  "generated_at": "2026-12-21T11:24:52+09:00",
   "indices": [
     {
       "name": "코스피",
       "symbol": "^KS11",
-      "price": 5150.47998046875,
-      "prev": 5153.66015625,
-      "change": -3.18017578125,
-      "change_pct": -0.06170713017220013,
+      "price": 5196.3798828125,
+      "prev": 5150.47998046875,
+      "change": 45.89990234375,
+      "change_pct": 0.8911771818899994,
       "unit": "KRW"
     },
     {
       "name": "코스닥",
       "symbol": "^KQ11",
-      "price": 746.9199829101562,
-      "prev": 743.4600219726562,
-      "change": 3.4599609375,
-      "change_pct": 0.46538627972483687,
+      "price": 759.1300048828125,
+      "prev": 746.9199829101562,
+      "change": 12.21002197265625,
+      "change_pct": 1.6347162014709333,
       "unit": "KRW"
     },
     {
@@ -58,28 +58,28 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.29000091552734,
-      "prev": 106.05000305175781,
-      "change": 0.23999786376953125,
-      "change_pct": 0.22630632424630864,
+      "price": 106.2699966430664,
+      "prev": 106.29000091552734,
+      "change": -0.0200042724609375,
+      "change_pct": -0.018820465037756137,
       "unit": ""
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
-      "price": 81.25,
-      "prev": 81.51000213623047,
-      "change": -0.26000213623046875,
-      "change_pct": -0.3189818788078526,
+      "price": 81.37999725341797,
+      "prev": 81.25,
+      "change": 0.12999725341796875,
+      "change_pct": 0.15999661959134617,
       "unit": "USD"
     },
     {
       "name": "금",
       "symbol": "GC=F",
-      "price": 3677.89990234375,
-      "prev": 3734.60009765625,
-      "change": -56.7001953125,
-      "change_pct": -1.5182400747026101,
+      "price": 3681.300048828125,
+      "prev": 3677.89990234375,
+      "change": 3.400146484375,
+      "change_pct": 0.09244804303152049,
       "unit": "USD"
     }
   ],
@@ -87,72 +87,72 @@
     {
       "name": "USD/KRW",
       "symbol": "KRW=X",
-      "price": 1347.0,
+      "price": 1337.6199951171875,
       "prev": 1338.800048828125,
-      "change": 8.199951171875,
-      "change_pct": 0.6124851264423362
+      "change": -1.1800537109375,
+      "change_pct": -0.08814264026733652
     },
     {
       "name": "JPY/KRW",
       "symbol": "JPYKRW=X",
-      "price": 8.290528297424316,
-      "prev": 8.343914985656738,
-      "change": -0.053386688232421875,
-      "change_pct": -0.6398278065415821
+      "price": 8.244999885559082,
+      "prev": 8.290528297424316,
+      "change": -0.045528411865234375,
+      "change_pct": -0.5491617690923152
     },
     {
       "name": "EUR/KRW",
       "symbol": "EURKRW=X",
-      "price": 1436.3900146484375,
-      "prev": 1444.2099609375,
-      "change": -7.8199462890625,
-      "change_pct": -0.5414687961289388
+      "price": 1428.0,
+      "prev": 1436.3900146484375,
+      "change": -8.3900146484375,
+      "change_pct": -0.5841042170215164
     }
   ],
   "stocks_kr": [
     {
       "name": "삼성전자",
       "symbol": "005930.KS",
-      "price": 178100.0,
-      "prev": 179000.0,
-      "change": -900.0,
-      "change_pct": -0.5027932960893855,
+      "price": 178700.0,
+      "prev": 178100.0,
+      "change": 600.0,
+      "change_pct": 0.3368893879842785,
       "currency": "KRW"
     },
     {
       "name": "SK하이닉스",
       "symbol": "000660.KS",
-      "price": 1225000.0,
-      "prev": 1224000.0,
-      "change": 1000.0,
-      "change_pct": 0.08169934640522876,
+      "price": 1219000.0,
+      "prev": 1225000.0,
+      "change": -6000.0,
+      "change_pct": -0.4897959183673469,
       "currency": "KRW"
     },
     {
       "name": "두산에너빌리티",
       "symbol": "034020.KS",
-      "price": 50400.0,
-      "prev": 48800.0,
-      "change": 1600.0,
-      "change_pct": 3.278688524590164,
+      "price": 52100.0,
+      "prev": 50400.0,
+      "change": 1700.0,
+      "change_pct": 3.373015873015873,
       "currency": "KRW"
     },
     {
       "name": "파마리서치",
       "symbol": "214450.KQ",
-      "price": 230000.0,
-      "prev": 231500.0,
-      "change": -1500.0,
-      "change_pct": -0.6479481641468683,
+      "price": 233000.0,
+      "prev": 230000.0,
+      "change": 3000.0,
+      "change_pct": 1.3043478260869565,
       "currency": "KRW"
     },
     {
       "name": "한화에어로스페이스",
       "symbol": "012450.KS",
-      "price": 627000.0,
-      "prev": 634000.0,
-      "change": -7000.0,
-      "change_pct": -1.1041009463722398,
+      "price": 661000.0,
+      "prev": 627000.0,
+      "change": 34000.0,
+      "change_pct": 5.422647527910686,
       "currency": "KRW"
     }
   ],
@@ -209,146 +209,146 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 46890.0390625,
-      "usd_change_pct": 2.597674993444402,
-      "krw": 63672000.0,
-      "krw_change_pct": -0.36148538
+      "usd": 46054.4296875,
+      "usd_change_pct": -2.109408749973327,
+      "krw": 62437000.0,
+      "krw_change_pct": -1.04914499
     },
     {
       "name": "Ethereum",
-      "usd": 1559.449951171875,
-      "usd_change_pct": 2.9480501741250533,
-      "krw": 2115000.0,
-      "krw_change_pct": -0.37682525
+      "usd": 1515.1199951171875,
+      "usd_change_pct": -3.0855475469332077,
+      "krw": 2056000.0,
+      "krw_change_pct": -1.7208412999999998
     }
   ],
   "crypto_indicators": {
     "fear_greed": {
-      "value": 13,
+      "value": 14,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 53.38,
-    "eth_dominance": 10.79
+    "btc_dominance": 54.18,
+    "eth_dominance": 10.84
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "“중학생 딸이 3일간 50만원 썼습니다”…부모들 아무말 못하고 지갑 연 이유",
-        "url": "https://www.mk.co.kr/news/culture/12238486",
-        "published": "Sun, 20 Dec 2026 08:57:33 +09:00"
+        "title": "“유튜브로 떴는데 첫 번째로 포기하네”…리센느 원이 채널, 장기 휴방 후폭풍",
+        "url": "https://www.mk.co.kr/news/culture/12239029",
+        "published": "Mon, 21 Dec 2026 10:07:44 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "AI의 “추천해요” 번역했더니…“네까짓 게 안사고 배겨?”였다 [Book]",
-        "url": "https://www.mk.co.kr/news/culture/12238466",
-        "published": "Sun, 20 Dec 2026 06:12:54 +09:00"
+        "title": "“14년째 각자 관리 중”…모델 이현이 S전자 남편과 통장 안합친 이유",
+        "url": "https://www.mk.co.kr/news/culture/12238992",
+        "published": "Mon, 21 Dec 2026 09:33:03 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "아침마다 돌체라떼 사오는 동료…마약중독자의 뇌와 다르지 않죠 [Book]",
-        "url": "https://www.mk.co.kr/news/culture/12238465",
-        "published": "Sun, 20 Dec 2026 06:12:24 +09:00"
+        "title": "“사귀기도 전에 동거”…23살 연상남과 ‘파격 연애’ 공개한 걸그룹 출신女",
+        "url": "https://www.mk.co.kr/news/culture/12238907",
+        "published": "Mon, 21 Dec 2026 08:51:44 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "李대통령, 한은 지방이전 반대 국힘에 &quot;대구·세종에선 독립적 업무 못하나&quot;",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450492",
-        "published": "2026-12-20 10:29:48"
+        "title": "[외환] 지칠 줄 모르는 수출…1,340원 초·중반대로",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450600",
+        "published": "2026-12-21 11:22:56"
       },
       {
         "source": "연합인포맥스",
-        "title": "李대통령, 5박9일 순방 마치고 귀국…인사 논란·지지율 하락 등 내치 시험대",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450491",
-        "published": "2026-12-20 10:25:37"
+        "title": "LS전선, 美 희토류 영구자석·동 소재 공장 부지 매입…내년 착공",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450599",
+        "published": "2026-12-21 11:20:14"
       },
       {
         "source": "연합인포맥스",
-        "title": "1월 등장한 아틀라스, 공장 부품도 나른다…올해 성과는",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450490",
-        "published": "2026-12-20 10:24:08"
+        "title": "&quot;韓·美·中 메모리 총집합&quot;…미래에셋, 글로벌메모리TOP10 ETF 출시",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450598",
+        "published": "2026-12-21 11:17:38"
       },
       {
         "source": "CNBC Top News",
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-        "published": "Fri, 18 Dec 2026 21:26:06 GMT"
+        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "published": "Sun, 20 Dec 2026 20:06:14 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-        "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-        "published": "Sat, 19 Dec 2026 14:30:01 GMT"
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "published": "Mon, 21 Dec 2026 01:35:58 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-        "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-        "published": "Sat, 19 Dec 2026 13:00:01 GMT"
+        "title": "Nvidia customer Megaspeed could face further action in Singapore",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+        "published": "Mon, 21 Dec 2026 02:02:34 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "사토시 추정 110만BTC⋯동결 놓고 논쟁",
-        "url": "https://www.blockmedia.co.kr/archives/1181564?utm_source=general&utm_medium=rss",
-        "published": "Sat, 19 Dec 2026 21:50:05 +0000"
+        "title": "비트코인 암호체계 개편안 ‘웨이스톤’ vs ‘해시스톤’…기존 암호 단독 사용 쟁점",
+        "url": "https://www.blockmedia.co.kr/archives/1181706?utm_source=general&utm_medium=rss",
+        "published": "Mon, 21 Dec 2026 02:00:39 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "[뉴욕 코인시황] 미 증시 반등·ETF 순유입…비트코인 4만7000달러 회복",
-        "url": "https://www.blockmedia.co.kr/archives/1181561?utm_source=general&utm_medium=rss",
-        "published": "Sat, 19 Dec 2026 21:29:18 +0000"
+        "title": "[개장시황] 코스피, 美 증시 훈풍에 5200선 출발…코스닥 2%대 강세",
+        "url": "https://www.blockmedia.co.kr/archives/1181649?utm_source=general&utm_medium=rss",
+        "published": "Mon, 21 Dec 2026 00:12:40 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "미 PCE·GDP 발표 뒤 비트코인 파생상품 잇단 만기",
-        "url": "https://www.blockmedia.co.kr/archives/1181558?utm_source=general&utm_medium=rss",
-        "published": "Sat, 19 Dec 2026 20:58:24 +0000"
+        "title": "[코인시황] 비트코인, 6% 급등 후 숨 고르기…조정 딛고 5만달러 재도전할까",
+        "url": "https://www.blockmedia.co.kr/archives/1181644?utm_source=general&utm_medium=rss",
+        "published": "Sun, 20 Dec 2026 23:23:39 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Binance restricts KuCoin transactions following EU sanctions",
-        "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 22:05:48 +0000"
+        "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+        "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Mon, 21 Dec 2026 01:32:03 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Here’s what happened in crypto today",
-        "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 21:58:56 +0000"
+        "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+        "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 19:00:00 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-        "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 21:31:21 +0000"
+        "title": "How the fight against financial crime is helping criminals",
+        "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 14:00:00 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "1~2년간 미친 듯 오르더니…44개월만에 ‘최대 낙폭’ 서울 집값, 주목할 점은",
-        "url": "https://www.mk.co.kr/news/realestate/12238488",
-        "published": "Sun, 20 Dec 2026 09:08:16 +09:00"
+        "title": "“남한산성입구역 도보 이용”…한신공영, ‘한신더휴 아르크엘’ 21일 청약 돌입",
+        "url": "https://www.mk.co.kr/news/realestate/12239099",
+        "published": "Mon, 21 Dec 2026 11:21:53 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "올해 도시정비 큰 장…‘투톱’ 압구정엔 현대, 여의도엔 래미안",
-        "url": "https://www.mk.co.kr/news/realestate/12238442",
-        "published": "Sat, 19 Dec 2026 20:40:31 +09:00"
+        "title": "“서울 전세 비상? 경기도는 전쟁”…매물 67% 증발하고 전셋값 2배 폭등",
+        "url": "https://www.mk.co.kr/news/realestate/12239081",
+        "published": "Mon, 21 Dec 2026 10:56:40 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“수십억대 아파트만 이러는 줄 알았죠”…서울 6억대까지 번진 집주인 대출",
-        "url": "https://www.mk.co.kr/news/realestate/12238430",
-        "published": "Sat, 19 Dec 2026 19:56:01 +09:00"
+        "title": "“공공·민간 통계 모두 꺾였다”…강남부터 떨어진 서울 집값, 내년까지 이어질까",
+        "url": "https://www.mk.co.kr/news/economy/12239072",
+        "published": "Mon, 21 Dec 2026 10:49:24 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“강남 아닙니다”…사라진 전세 자리, 월세 400만원 고가 계약 속출",
-        "url": "https://www.mk.co.kr/news/economy/12238348",
-        "published": "Sat, 19 Dec 2026 13:36:36 +09:00"
+        "title": "“서울 입주 465가구뿐” 내년 1월 아파트 입주 ‘반토막’…전세 대란 우려",
+        "url": "https://www.mk.co.kr/news/realestate/12239019",
+        "published": "Mon, 21 Dec 2026 09:58:05 +09:00"
       }
     ]
   }
