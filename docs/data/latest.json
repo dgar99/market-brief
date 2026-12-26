@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:15:53+09:00",
+  "generated_at": "2026-12-26T12:12:49+09:00",
   "indices": [
     {
       "name": "코스피",
@@ -58,10 +58,10 @@
     {
       "name": "달러인덱스",
       "symbol": "DX-Y.NYB",
-      "price": 106.06400299072266,
+      "price": 106.05999755859375,
       "prev": 106.37000274658203,
-      "change": -0.305999755859375,
-      "change_pct": -0.2876748594135085,
+      "change": -0.31000518798828125,
+      "change_pct": -0.2914404249164529,
       "unit": ""
     },
     {
@@ -87,26 +87,26 @@
     {
       "name": "USD/KRW",
       "symbol": "KRW=X",
-      "price": 1333.0999755859375,
-      "prev": 1336.25,
-      "change": -3.1500244140625,
-      "change_pct": -0.23573615820860616
+      "price": 1336.25,
+      "prev": 1336.3299560546875,
+      "change": -0.0799560546875,
+      "change_pct": -0.0059832569288170556
     },
     {
       "name": "JPY/KRW",
       "symbol": "JPYKRW=X",
-      "price": 8.211999893188477,
-      "prev": 8.25760555267334,
-      "change": -0.04560565948486328,
-      "change_pct": -0.5522867275986413
+      "price": 8.25760555267334,
+      "prev": 8.2715482711792,
+      "change": -0.013942718505859375,
+      "change_pct": -0.16856237851431516
     },
     {
       "name": "EUR/KRW",
       "symbol": "EURKRW=X",
-      "price": 1425.800048828125,
-      "prev": 1426.510009765625,
-      "change": -0.7099609375,
-      "change_pct": -0.04976908207020898
+      "price": 1426.510009765625,
+      "prev": 1430.510009765625,
+      "change": -4.0,
+      "change_pct": -0.27962055299811295
     }
   ],
   "stocks_kr": [
@@ -209,17 +209,17 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 49255.83984375,
-      "usd_change_pct": 4.802368146317612,
-      "krw": 66433000.0,
-      "krw_change_pct": 0.40656549999999997
+      "usd": 49341.83984375,
+      "usd_change_pct": 0.3137865560503936,
+      "krw": 66600000.0,
+      "krw_change_pct": -0.9709604000000001
     },
     {
       "name": "Ethereum",
-      "usd": 1559.93994140625,
-      "usd_change_pct": 2.350729768955688,
-      "krw": 2102000.0,
-      "krw_change_pct": 0.09523809999999999
+      "usd": 1567.530029296875,
+      "usd_change_pct": 0.4829693841340242,
+      "krw": 2117000.0,
+      "krw_change_pct": -1.21325245
     }
   ],
   "crypto_indicators": {
@@ -227,46 +227,52 @@
       "value": 15,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 54.43,
-    "eth_dominance": 10.48
+    "btc_dominance": 54.44,
+    "eth_dominance": 10.52
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "‘골든’ 혹평 1년 만에 또…소향, 박정현과 듀엣에 “고음도 적당히” 시끌",
-        "url": "https://www.mk.co.kr/news/culture/12242746",
-        "published": "Fri, 25 Dec 2026 10:59:27 +09:00"
+        "title": "‘어벤져스’ 400만·‘듄’ 100만 돌파…연말 극장가 달궜다",
+        "url": "https://www.mk.co.kr/news/culture/12243138",
+        "published": "Sat, 26 Dec 2026 10:39:13 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "JYP 10억·아이유 6억·임영웅 4억…무려 24억6000만원 ‘착한 플렉스’",
-        "url": "https://www.mk.co.kr/news/culture/12242741",
-        "published": "Fri, 25 Dec 2026 10:23:28 +09:00"
+        "title": "블핑 리사, 통 큰 플렉스…팬들에 택시비, 스태프엔 명품백",
+        "url": "https://www.mk.co.kr/news/culture/12243137",
+        "published": "Sat, 26 Dec 2026 10:27:32 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "“강릉에 땅 샀어?”란 소리까지 듣는 한 프리랜서는 왜 강릉 여행이 기쁨을 준다고 했을까 [장주영 기자의 여책저책]",
-        "url": "https://www.mk.co.kr/news/culture/12242733",
-        "published": "Fri, 25 Dec 2026 10:02:50 +09:00"
+        "title": "“저 1000% 얼굴 손 안 댔어요”…브라이언이 해명한 ‘그 수술’ [헬스타클럽]",
+        "url": "https://www.mk.co.kr/news/culture/12241946",
+        "published": "Sat, 26 Dec 2026 09:24:22 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "日 11월 실업률 2.5%…예상치 2.4% 상회",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451325",
-        "published": "2026-12-25 12:12:40"
+        "title": "[외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451350",
+        "published": "2026-12-26 09:59:24"
       },
       {
         "source": "연합인포맥스",
-        "title": "트럼프 &quot;칩 통제법 세부 사항 대통령에 달려&quot;",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451324",
-        "published": "2026-12-25 11:54:38"
+        "title": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451349",
+        "published": "2026-12-26 09:57:56"
       },
       {
         "source": "연합인포맥스",
-        "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451323",
-        "published": "2026-12-25 11:29:53"
+        "title": "&quot;미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성&quot;",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451348",
+        "published": "2026-12-26 09:10:02"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "published": "Fri, 25 Dec 2026 12:00:01 GMT"
       },
       {
         "source": "CNBC Top News",
@@ -276,79 +282,73 @@
       },
       {
         "source": "CNBC Top News",
-        "title": "Business is booming in the year-round Christmas town",
-        "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-        "published": "Thu, 24 Dec 2026 22:35:24 GMT"
-      },
-      {
-        "source": "CNBC Top News",
-        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-        "published": "Thu, 24 Dec 2026 14:18:35 GMT"
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "published": "Thu, 24 Dec 2026 16:34:28 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "비트코인 5만달러 공략, 산타 랠리 기대감 고조(종합)",
-        "url": "https://www.blockmedia.co.kr/archives/1183647?utm_source=general&utm_medium=rss",
-        "published": "Fri, 25 Dec 2026 01:12:45 +0000"
+        "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
+        "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
+        "published": "Sat, 26 Dec 2026 01:55:42 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "[속보] 비트코인 49K 재돌파…산타 랠리 시동거나?",
-        "url": "https://www.blockmedia.co.kr/archives/1183630?utm_source=general&utm_medium=rss",
-        "published": "Fri, 25 Dec 2026 00:21:24 +0000"
+        "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
+        "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
+        "published": "Sat, 26 Dec 2026 01:11:39 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "UAE, 트럼프 일가 월드리버티·디지털자산 은행 지분 모두 정리(재종합)",
-        "url": "https://www.blockmedia.co.kr/archives/1183595?utm_source=general&utm_medium=rss",
-        "published": "Thu, 24 Dec 2026 21:54:06 +0000"
+        "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
+        "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
+        "published": "Sat, 26 Dec 2026 00:59:03 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "6 of the biggest crypto security questions this year",
-        "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 25 Dec 2026 01:49:00 +0000"
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 25 Dec 2026 21:50:46 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-        "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 24 Dec 2026 18:00:00 +0000"
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 25 Dec 2026 18:00:00 +0000"
       },
       {
         "source": "Cointelegraph",
-        "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-        "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Thu, 24 Dec 2026 17:31:54 +0000"
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 25 Dec 2026 16:04:58 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "금천구 관악산벽산타운5 59.34㎡ 5억 5천만원… 최근 3년 신고가 [MAI부동산]",
-        "url": "https://www.mk.co.kr/news/realestate/12242765",
-        "published": "Fri, 25 Dec 2026 11:50:32 +09:00"
+        "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
+        "url": "https://www.mk.co.kr/news/realestate/12243129",
+        "published": "Sat, 26 Dec 2026 09:58:15 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "동대문구 휘경해모로프레스티지 59.77㎡ 12억 6800만원… 최근 3년 신고가 [MAI부동산]",
-        "url": "https://www.mk.co.kr/news/realestate/12242759",
-        "published": "Fri, 25 Dec 2026 11:50:22 +09:00"
+        "title": "“직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 영향은",
+        "url": "https://www.mk.co.kr/news/realestate/12243111",
+        "published": "Sat, 26 Dec 2026 09:03:54 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "구로구 고척동 양우 59.94㎡ 5억 5500만원… 최근 3년 신고가 [MAI부동산]",
-        "url": "https://www.mk.co.kr/news/realestate/12242764",
-        "published": "Fri, 25 Dec 2026 11:50:22 +09:00"
+        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
+        "url": "https://www.mk.co.kr/news/realestate/12243041",
+        "published": "Fri, 25 Dec 2026 17:34:09 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "양천구 신월동 롯데캐슬 84.966㎡ 12억 9200만원… 최근 3년 신고가 [MAI부동산]",
-        "url": "https://www.mk.co.kr/news/realestate/12242763",
-        "published": "Fri, 25 Dec 2026 11:50:22 +09:00"
+        "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
+        "url": "https://www.mk.co.kr/news/realestate/12242935",
+        "published": "Fri, 25 Dec 2026 16:36:46 +09:00"
       }
     ]
   }
