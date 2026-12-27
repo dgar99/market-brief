@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:12:49+09:00",
+  "generated_at": "2026-12-27T11:42:00+09:00",
   "indices": [
     {
       "name": "코스피",
@@ -87,10 +87,10 @@
     {
       "name": "USD/KRW",
       "symbol": "KRW=X",
-      "price": 1336.25,
-      "prev": 1336.3299560546875,
-      "change": -0.0799560546875,
-      "change_pct": -0.0059832569288170556
+      "price": 1332.780029296875,
+      "prev": 1336.25,
+      "change": -3.469970703125,
+      "change_pct": -0.25967975327408793
     },
     {
       "name": "JPY/KRW",
@@ -209,146 +209,146 @@
   "crypto": [
     {
       "name": "Bitcoin",
-      "usd": 49341.83984375,
-      "usd_change_pct": 0.3137865560503936,
-      "krw": 66600000.0,
-      "krw_change_pct": -0.9709604000000001
+      "usd": 49150.51171875,
+      "usd_change_pct": -1.415306809774281,
+      "krw": 66379000.0,
+      "krw_change_pct": -0.29440481
     },
     {
       "name": "Ethereum",
-      "usd": 1567.530029296875,
-      "usd_change_pct": 0.4829693841340242,
-      "krw": 2117000.0,
-      "krw_change_pct": -1.21325245
+      "usd": 1575.6600341796875,
+      "usd_change_pct": -0.7661219023544951,
+      "krw": 2128000.0,
+      "krw_change_pct": -0.18761726
     }
   ],
   "crypto_indicators": {
     "fear_greed": {
-      "value": 15,
+      "value": 16,
       "label": "Extreme Fear"
     },
-    "btc_dominance": 54.44,
-    "eth_dominance": 10.52
+    "btc_dominance": 55.31,
+    "eth_dominance": 10.77
   },
   "news": {
     "general": [
       {
         "source": "매일경제 증권",
-        "title": "‘어벤져스’ 400만·‘듄’ 100만 돌파…연말 극장가 달궜다",
-        "url": "https://www.mk.co.kr/news/culture/12243138",
-        "published": "Sat, 26 Dec 2026 10:39:13 +09:00"
+        "title": "경주 토박이가 말하는 경주가 국제적 관광지로 발돋움하기 위해 필요한 조건 [장주영 기자의 여책저책]",
+        "url": "https://www.mk.co.kr/news/culture/12243426",
+        "published": "Sun, 27 Dec 2026 06:57:35 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "블핑 리사, 통 큰 플렉스…팬들에 택시비, 스태프엔 명품백",
-        "url": "https://www.mk.co.kr/news/culture/12243137",
-        "published": "Sat, 26 Dec 2026 10:27:32 +09:00"
+        "title": "“죄송한 마음 컸다”…안성재, ‘와인 바꿔치기 논란’ 7개월 만 유튜브 복귀",
+        "url": "https://www.mk.co.kr/news/culture/12243222",
+        "published": "Sat, 26 Dec 2026 18:08:27 +09:00"
       },
       {
         "source": "매일경제 증권",
-        "title": "“저 1000% 얼굴 손 안 댔어요”…브라이언이 해명한 ‘그 수술’ [헬스타클럽]",
-        "url": "https://www.mk.co.kr/news/culture/12241946",
-        "published": "Sat, 26 Dec 2026 09:24:22 +09:00"
+        "title": "“동생을 위해”...정지소, 새아버지 성으로 개명한 이유",
+        "url": "https://www.mk.co.kr/news/culture/12243195",
+        "published": "Sat, 26 Dec 2026 15:38:29 +09:00"
       },
       {
         "source": "연합인포맥스",
-        "title": "[외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451350",
-        "published": "2026-12-26 09:59:24"
+        "title": "한은, 부총재 중심 지방이전 TF 가동…입법 대응 집중",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451368",
+        "published": "2026-12-27 11:16:50"
       },
       {
         "source": "연합인포맥스",
-        "title": "NDF, 1,333.50/ 1,333.90원…0.90원↑",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451349",
-        "published": "2026-12-26 09:57:56"
+        "title": "LG전자 AI홈 솔루션 'LG 씽큐 프로' 내년 1월 국내 출시",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451367",
+        "published": "2026-12-27 10:00:13"
       },
       {
         "source": "연합인포맥스",
-        "title": "&quot;미래기금에 크레디트 연초효과 장기화…1분기 지속 가능성&quot;",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451348",
-        "published": "2026-12-26 09:10:02"
+        "title": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366",
+        "published": "2026-12-27 10:00:11"
       },
       {
         "source": "CNBC Top News",
-        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-        "published": "Fri, 25 Dec 2026 12:00:01 GMT"
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "published": "Sat, 26 Dec 2026 06:00:01 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-        "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-        "published": "Fri, 25 Dec 2026 00:22:25 GMT"
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "published": "Sat, 26 Dec 2026 21:04:40 GMT"
       },
       {
         "source": "CNBC Top News",
-        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-        "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-        "published": "Thu, 24 Dec 2026 16:34:28 GMT"
+        "title": "Buffett's children remain in control at Berkshire... for now",
+        "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "published": "Sat, 26 Dec 2026 13:52:10 GMT"
       }
     ],
     "crypto": [
       {
         "source": "블록미디어",
-        "title": "베니스토큰(VVV)에 위믹스의 ‘위험한 향기’가…주주와 코인 홀더 이해상충",
-        "url": "https://www.blockmedia.co.kr/archives/1183840?utm_source=general&utm_medium=rss",
-        "published": "Sat, 26 Dec 2026 01:55:42 +0000"
+        "title": "“사토시의 이름을 찾아서” 코인베이스 임원, 디지털지문까지 뒤졌다",
+        "url": "https://www.blockmedia.co.kr/archives/1183967?utm_source=general&utm_medium=rss",
+        "published": "Sun, 27 Dec 2026 00:34:18 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "리플이 관리하는 XRP 308억개 소각 제안⋯탈중앙 전환-재산권 침해 논란(종합)",
-        "url": "https://www.blockmedia.co.kr/archives/1183831?utm_source=general&utm_medium=rss",
-        "published": "Sat, 26 Dec 2026 01:11:39 +0000"
+        "title": "엔비디아, 고점 대비 41% 급락…오픈AI·앤트로픽에 도전장",
+        "url": "https://www.blockmedia.co.kr/archives/1183965?utm_source=general&utm_medium=rss",
+        "published": "Sat, 26 Dec 2026 22:00:53 +0000"
       },
       {
         "source": "블록미디어",
-        "title": "[속보] “AI로 XRP 소각 프로그램 만들었다”",
-        "url": "https://www.blockmedia.co.kr/archives/1183827?utm_source=general&utm_medium=rss",
-        "published": "Sat, 26 Dec 2026 00:59:03 +0000"
+        "title": "EU 미카 시행 2년…등록 백서 10건 중 1건 오류",
+        "url": "https://www.blockmedia.co.kr/archives/1183963?utm_source=general&utm_medium=rss",
+        "published": "Sat, 26 Dec 2026 21:49:17 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 26 Dec 2026 18:00:00 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+        "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sat, 26 Dec 2026 12:00:00 +0000"
       },
       {
         "source": "Cointelegraph",
         "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
         "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "published": "Fri, 25 Dec 2026 21:50:46 +0000"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-        "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 25 Dec 2026 18:00:00 +0000"
-      },
-      {
-        "source": "Cointelegraph",
-        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 25 Dec 2026 16:04:58 +0000"
       }
     ],
     "realestate": [
       {
         "source": "매일경제 부동산",
-        "title": "“32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’",
-        "url": "https://www.mk.co.kr/news/realestate/12243129",
-        "published": "Sat, 26 Dec 2026 09:58:15 +09:00"
+        "title": "파나마서 45년 산 79세가 고국에서 노후를 택한 곳 … 온천·숲길 갖춘 고창타워",
+        "url": "https://www.mk.co.kr/news/realestate/12242943",
+        "published": "Sun, 27 Dec 2026 05:30:00 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "“직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 영향은",
-        "url": "https://www.mk.co.kr/news/realestate/12243111",
-        "published": "Sat, 26 Dec 2026 09:03:54 +09:00"
+        "title": "“비싸게 분양하더니 이렇게 밖에 못 짓나요?”…10대 건설사 하자 봤더니",
+        "url": "https://www.mk.co.kr/news/realestate/12243191",
+        "published": "Sat, 26 Dec 2026 15:25:44 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "강북 신축 분양권 가격 뚝 …'얼죽신' 열풍도 꺼지나",
-        "url": "https://www.mk.co.kr/news/realestate/12243041",
-        "published": "Fri, 25 Dec 2026 17:34:09 +09:00"
+        "title": "영등포구 양평동1가 신동아 50.81㎡ 13억 7500만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12243186",
+        "published": "Sat, 26 Dec 2026 14:51:21 +09:00"
       },
       {
         "source": "매일경제 부동산",
-        "title": "결국 해 넘기는 오피스 매각전…스테이트남산·르네스퀘어 새해엔 결실 맺을까 [M&A복덕방]",
-        "url": "https://www.mk.co.kr/news/realestate/12242935",
-        "published": "Fri, 25 Dec 2026 16:36:46 +09:00"
+        "title": "구로구 고척동 대우 114.95㎡ 9억 2800만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12243185",
+        "published": "Sat, 26 Dec 2026 14:51:21 +09:00"
       }
     ]
   }
