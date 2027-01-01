@@ -1,0 +1,347 @@
+{
+  "generated_at": "2027-01-01T12:53:19+09:00",
+  "indices": [
+    {
+      "name": "코스피",
+      "symbol": "^KS11",
+      "price": 5177.7998046875,
+      "prev": 5238.43994140625,
+      "change": -60.64013671875,
+      "change_pct": -1.1575991592350157,
+      "unit": "KRW"
+    },
+    {
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "price": 779.1099853515625,
+      "prev": 761.7999877929688,
+      "change": 17.30999755859375,
+      "change_pct": 2.2722496502977125,
+      "unit": "KRW"
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "price": 24493.16796875,
+      "prev": 24729.8203125,
+      "change": -236.65234375,
+      "change_pct": -0.9569513274238434,
+      "unit": "USD"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7265.60986328125,
+      "prev": 7331.43994140625,
+      "change": -65.830078125,
+      "change_pct": -0.8979147159510533,
+      "unit": "USD"
+    },
+    {
+      "name": "VIX",
+      "symbol": "^VIX",
+      "price": 17.690000534057617,
+      "prev": 16.81999969482422,
+      "change": 0.8700008392333984,
+      "change_pct": 5.172418876446897,
+      "unit": ""
+    },
+    {
+      "name": "미국 10Y",
+      "symbol": "^TNX",
+      "price": 5.199999809265137,
+      "prev": 5.056000232696533,
+      "change": 0.14399957656860352,
+      "change_pct": 2.8480927599127845,
+      "unit": "%"
+    },
+    {
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "price": 107.4469985961914,
+      "prev": 107.0,
+      "change": 0.44699859619140625,
+      "change_pct": 0.41775569737514606,
+      "unit": ""
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "USD"
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "USD"
+    }
+  ],
+  "fx": [
+    {
+      "name": "USD/KRW",
+      "symbol": "KRW=X",
+      "price": 1326.800048828125,
+      "prev": 1333.6099853515625,
+      "change": -6.8099365234375,
+      "change_pct": -0.510639287215766
+    },
+    {
+      "name": "JPY/KRW",
+      "symbol": "JPYKRW=X",
+      "price": 8.119999885559082,
+      "prev": 8.210482597351074,
+      "change": -0.09048271179199219,
+      "change_pct": -1.1020388962420355
+    },
+    {
+      "name": "EUR/KRW",
+      "symbol": "EURKRW=X",
+      "price": 1398.0,
+      "prev": 1412.18994140625,
+      "change": -14.18994140625,
+      "change_pct": -1.0048181898335677
+    }
+  ],
+  "stocks_kr": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "price": 176100.0,
+      "prev": 181100.0,
+      "change": -5000.0,
+      "change_pct": -2.7609055770292654,
+      "currency": "KRW"
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "price": 1124000.0,
+      "prev": 1157000.0,
+      "change": -33000.0,
+      "change_pct": -2.8522039757994815,
+      "currency": "KRW"
+    },
+    {
+      "name": "두산에너빌리티",
+      "symbol": "034020.KS",
+      "price": 55800.0,
+      "prev": 55900.0,
+      "change": -100.0,
+      "change_pct": -0.17889087656529518,
+      "currency": "KRW"
+    },
+    {
+      "name": "파마리서치",
+      "symbol": "214450.KQ",
+      "price": 237000.0,
+      "prev": 231500.0,
+      "change": 5500.0,
+      "change_pct": 2.375809935205184,
+      "currency": "KRW"
+    },
+    {
+      "name": "한화에어로스페이스",
+      "symbol": "012450.KS",
+      "price": 752000.0,
+      "prev": 777000.0,
+      "change": -25000.0,
+      "change_pct": -3.2175032175032174,
+      "currency": "KRW"
+    }
+  ],
+  "stocks_us": [
+    {
+      "name": "Google (Alphabet)",
+      "symbol": "GOOGL",
+      "price": 281.25,
+      "prev": 282.04998779296875,
+      "change": -0.79998779296875,
+      "change_pct": -0.28363333720686407,
+      "currency": "USD"
+    },
+    {
+      "name": "Meta",
+      "symbol": "META",
+      "price": 703.1300048828125,
+      "prev": 705.1900024414062,
+      "change": -2.05999755859375,
+      "change_pct": -0.2921195070068955,
+      "currency": "USD"
+    },
+    {
+      "name": "Tesla",
+      "symbol": "TSLA",
+      "price": 389.989990234375,
+      "prev": 387.5400085449219,
+      "change": 2.449981689453125,
+      "change_pct": 0.63218806715001,
+      "currency": "USD"
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "price": 134.85000610351562,
+      "prev": 136.6699981689453,
+      "change": -1.8199920654296875,
+      "change_pct": -1.3316690493987533,
+      "currency": "USD"
+    },
+    {
+      "name": "Micron",
+      "symbol": "MU",
+      "price": 680.030029296875,
+      "prev": 698.219970703125,
+      "change": -18.18994140625,
+      "change_pct": -2.6051877874435867,
+      "currency": "USD"
+    }
+  ],
+  "stocks_unlisted": [
+    "X-energy (비상장)"
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "usd": 49151.26953125,
+      "usd_change_pct": -1.5758147960995543,
+      "krw": 66580000.0,
+      "krw_change_pct": -0.25169293
+    },
+    {
+      "name": "Ethereum",
+      "usd": 1590.31005859375,
+      "usd_change_pct": -0.26633268542810357,
+      "krw": 2154000.0,
+      "krw_change_pct": -0.41608877
+    }
+  ],
+  "crypto_indicators": {
+    "fear_greed": {
+      "value": 19,
+      "label": "Extreme Fear"
+    },
+    "btc_dominance": 54.43,
+    "eth_dominance": 10.7
+  },
+  "news": {
+    "general": [
+      {
+        "source": "매일경제 증권",
+        "title": "공구벨트 매고 변기 고치던 여자…미쳐가는 주부의 인생연기였다 [2027 골든글로브]",
+        "url": "https://www.mk.co.kr/news/culture/12247638",
+        "published": "Fri, 01 Jan 2027 09:52:09 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "남궁민, 남자 배우 최초 지상파 3사 연기대상 석권",
+        "url": "https://www.mk.co.kr/news/culture/12247618",
+        "published": "Fri, 01 Jan 2027 08:31:32 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "‘김부장’ 소지섭, 대상 “마지막 기회…받고 싶었다”",
+        "url": "https://www.mk.co.kr/news/culture/12247615",
+        "published": "Fri, 01 Jan 2027 08:20:34 +09:00"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "박홍근 &quot;양극화 완화에 모든 역량 쏟아야…민생에 온전히 집중&quot;",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452190",
+        "published": "2027-01-01 11:51:13"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "반도체의 끝없는 질주…12월 수출 1천413억달러·전망치 상회(종합2보)",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452189",
+        "published": "2027-01-01 11:11:34"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "김민석, 신년 인사회서 &quot;조희대 탄핵으로 민주주의 바로 세울 것&quot;",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452188",
+        "published": "2027-01-01 10:09:39"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+        "published": "Thu, 31 Dec 2026 23:22:08 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "published": "Thu, 31 Dec 2026 17:03:21 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+        "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+        "published": "Thu, 31 Dec 2026 21:18:13 GMT"
+      }
+    ],
+    "crypto": [
+      {
+        "source": "블록미디어",
+        "title": "미국 증시 새해에도 달릴까? S&P500 최대 9000포인트 전망",
+        "url": "https://www.blockmedia.co.kr/archives/1185898?utm_source=general&utm_medium=rss",
+        "published": "Fri, 01 Jan 2027 03:38:53 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "미국 경제 견조하지만 위험 상존…인플레가 최대 변수",
+        "url": "https://www.blockmedia.co.kr/archives/1185896?utm_source=general&utm_medium=rss",
+        "published": "Fri, 01 Jan 2027 02:21:06 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "“침체와 과열 공존하는 2027년… ‘상방 블랙스완’과 채권 ‘숨구멍’으로 생존하라”",
+        "url": "https://www.blockmedia.co.kr/archives/1185884?utm_source=general&utm_medium=rss",
+        "published": "Fri, 01 Jan 2027 00:55:05 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+        "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Thu, 31 Dec 2026 18:00:00 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+        "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Thu, 31 Dec 2026 17:32:01 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+        "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Thu, 31 Dec 2026 16:59:29 +0000"
+      }
+    ],
+    "realestate": [
+      {
+        "source": "매일경제 부동산",
+        "title": "구로구 온수힐스테이트 59.96㎡ 8억 2천만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247658",
+        "published": "Fri, 01 Jan 2027 10:49:28 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "강서구 염창동 삼성한마음 84.87㎡ 12억 3천만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247657",
+        "published": "Fri, 01 Jan 2027 10:49:28 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "강동구 천호롯데아파트 59.99㎡ 7억 6500만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247660",
+        "published": "Fri, 01 Jan 2027 10:49:28 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "동작구 힐스테이트 상도 센트럴파크 118㎡ 22억 1천만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247659",
+        "published": "Fri, 01 Jan 2027 10:49:28 +09:00"
+      }
+    ]
+  }
+}
