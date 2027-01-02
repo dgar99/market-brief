@@ -1,0 +1,347 @@
+{
+  "generated_at": "2027-01-02T12:34:23+09:00",
+  "indices": [
+    {
+      "name": "코스피",
+      "symbol": "^KS11",
+      "price": 5177.7998046875,
+      "prev": 5238.43994140625,
+      "change": -60.64013671875,
+      "change_pct": -1.1575991592350157,
+      "unit": "KRW"
+    },
+    {
+      "name": "코스닥",
+      "symbol": "^KQ11",
+      "price": 779.1099853515625,
+      "prev": 761.7999877929688,
+      "change": 17.30999755859375,
+      "change_pct": 2.2722496502977125,
+      "unit": "KRW"
+    },
+    {
+      "name": "나스닥",
+      "symbol": "^IXIC",
+      "price": 24493.169921875,
+      "prev": 24729.8203125,
+      "change": -236.650390625,
+      "change_pct": -0.9569434295702589,
+      "unit": "USD"
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "price": 7265.60986328125,
+      "prev": 7331.43994140625,
+      "change": -65.830078125,
+      "change_pct": -0.8979147159510533,
+      "unit": "USD"
+    },
+    {
+      "name": "VIX",
+      "symbol": "^VIX",
+      "price": 17.690000534057617,
+      "prev": 16.81999969482422,
+      "change": 0.8700008392333984,
+      "change_pct": 5.172418876446897,
+      "unit": ""
+    },
+    {
+      "name": "미국 10Y",
+      "symbol": "^TNX",
+      "price": 5.199999809265137,
+      "prev": 5.056000232696533,
+      "change": 0.14399957656860352,
+      "change_pct": 2.8480927599127845,
+      "unit": "%"
+    },
+    {
+      "name": "달러인덱스",
+      "symbol": "DX-Y.NYB",
+      "price": 107.44000244140625,
+      "prev": 107.0,
+      "change": 0.44000244140625,
+      "change_pct": 0.41121723495911217,
+      "unit": ""
+    },
+    {
+      "name": "WTI 유가",
+      "symbol": "CL=F",
+      "unit": "USD"
+    },
+    {
+      "name": "금",
+      "symbol": "GC=F",
+      "unit": "USD"
+    }
+  ],
+  "fx": [
+    {
+      "name": "USD/KRW",
+      "symbol": "KRW=X",
+      "price": 1326.800048828125,
+      "prev": 1333.6099853515625,
+      "change": -6.8099365234375,
+      "change_pct": -0.510639287215766
+    },
+    {
+      "name": "JPY/KRW",
+      "symbol": "JPYKRW=X",
+      "price": 8.210482597351074,
+      "prev": 8.176061630249023,
+      "change": 0.03442096710205078,
+      "change_pct": 0.42099691341248363
+    },
+    {
+      "name": "EUR/KRW",
+      "symbol": "EURKRW=X",
+      "price": 1412.18994140625,
+      "prev": 1413.6300048828125,
+      "change": -1.4400634765625,
+      "change_pct": -0.10186990029840792
+    }
+  ],
+  "stocks_kr": [
+    {
+      "name": "삼성전자",
+      "symbol": "005930.KS",
+      "price": 176100.0,
+      "prev": 181100.0,
+      "change": -5000.0,
+      "change_pct": -2.7609055770292654,
+      "currency": "KRW"
+    },
+    {
+      "name": "SK하이닉스",
+      "symbol": "000660.KS",
+      "price": 1124000.0,
+      "prev": 1157000.0,
+      "change": -33000.0,
+      "change_pct": -2.8522039757994815,
+      "currency": "KRW"
+    },
+    {
+      "name": "두산에너빌리티",
+      "symbol": "034020.KS",
+      "price": 55800.0,
+      "prev": 55900.0,
+      "change": -100.0,
+      "change_pct": -0.17889087656529518,
+      "currency": "KRW"
+    },
+    {
+      "name": "파마리서치",
+      "symbol": "214450.KQ",
+      "price": 237000.0,
+      "prev": 231500.0,
+      "change": 5500.0,
+      "change_pct": 2.375809935205184,
+      "currency": "KRW"
+    },
+    {
+      "name": "한화에어로스페이스",
+      "symbol": "012450.KS",
+      "price": 752000.0,
+      "prev": 777000.0,
+      "change": -25000.0,
+      "change_pct": -3.2175032175032174,
+      "currency": "KRW"
+    }
+  ],
+  "stocks_us": [
+    {
+      "name": "Google (Alphabet)",
+      "symbol": "GOOGL",
+      "price": 281.25,
+      "prev": 282.04998779296875,
+      "change": -0.79998779296875,
+      "change_pct": -0.28363333720686407,
+      "currency": "USD"
+    },
+    {
+      "name": "Meta",
+      "symbol": "META",
+      "price": 703.1300048828125,
+      "prev": 705.1900024414062,
+      "change": -2.05999755859375,
+      "change_pct": -0.2921195070068955,
+      "currency": "USD"
+    },
+    {
+      "name": "Tesla",
+      "symbol": "TSLA",
+      "price": 389.989990234375,
+      "prev": 387.5400085449219,
+      "change": 2.449981689453125,
+      "change_pct": 0.63218806715001,
+      "currency": "USD"
+    },
+    {
+      "name": "Nvidia",
+      "symbol": "NVDA",
+      "price": 134.85000610351562,
+      "prev": 136.6699981689453,
+      "change": -1.8199920654296875,
+      "change_pct": -1.3316690493987533,
+      "currency": "USD"
+    },
+    {
+      "name": "Micron",
+      "symbol": "MU",
+      "price": 680.030029296875,
+      "prev": 698.219970703125,
+      "change": -18.18994140625,
+      "change_pct": -2.6051877874435867,
+      "currency": "USD"
+    }
+  ],
+  "stocks_unlisted": [
+    "X-energy (비상장)"
+  ],
+  "crypto": [
+    {
+      "name": "Bitcoin",
+      "usd": 47221.05078125,
+      "usd_change_pct": -4.261964453838268,
+      "krw": 64160000.0,
+      "krw_change_pct": -0.37112378
+    },
+    {
+      "name": "Ethereum",
+      "usd": 1543.4300537109375,
+      "usd_change_pct": -3.3912746217492935,
+      "krw": 2098000.0,
+      "krw_change_pct": -0.42714759999999996
+    }
+  ],
+  "crypto_indicators": {
+    "fear_greed": {
+      "value": 12,
+      "label": "Extreme Fear"
+    },
+    "btc_dominance": 53.83,
+    "eth_dominance": 10.7
+  },
+  "news": {
+    "general": [
+      {
+        "source": "매일경제 증권",
+        "title": "‘현대家 며느리’ 노현정, 20년 만에 KBS로…유튜브 이어 예능까지",
+        "url": "https://www.mk.co.kr/news/culture/12247963",
+        "published": "Sat, 02 Jan 2027 10:09:50 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "노숙하던 무명 배우, 거액 제안 걷어찼다… 200배 대박친 그의 영화는 [2027 골든글로브]",
+        "url": "https://www.mk.co.kr/news/culture/12247961",
+        "published": "Sat, 02 Jan 2027 10:03:25 +09:00"
+      },
+      {
+        "source": "매일경제 증권",
+        "title": "“뉴진스 활동했으면”…민희진, 법적 공방 속 여전한 애정",
+        "url": "https://www.mk.co.kr/news/culture/12247943",
+        "published": "Sat, 02 Jan 2027 09:34:38 +09:00"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "삼성전자 노조 동행, 오늘 서초사옥서 집회…이재용 회장에 소통 요구",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452217",
+        "published": "2027-01-02 11:03:30"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "[2027 신년사] SK하이닉스 곽노정 &quot;AI가 세상 바꾸는 속도보다 빨리 변해야&quot;",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452216",
+        "published": "2027-01-02 11:02:27"
+      },
+      {
+        "source": "연합인포맥스",
+        "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452215",
+        "published": "2027-01-02 10:57:51"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "Trump says the U.S. has launched airstrikes against Iran",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "published": "Sat, 02 Jan 2027 01:47:44 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+        "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "published": "Fri, 01 Jan 2027 17:22:10 GMT"
+      },
+      {
+        "source": "CNBC Top News",
+        "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+        "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "published": "Fri, 01 Jan 2027 05:01:01 GMT"
+      }
+    ],
+    "crypto": [
+      {
+        "source": "블록미디어",
+        "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”(종합)",
+        "url": "https://www.blockmedia.co.kr/archives/1186111?utm_source=general&utm_medium=rss",
+        "published": "Sat, 02 Jan 2027 01:23:00 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "[속보] 비트코인 47K 밑으로, CNN “이란 공습 3~7일 지속될 것”",
+        "url": "https://www.blockmedia.co.kr/archives/1186109?utm_source=general&utm_medium=rss",
+        "published": "Sat, 02 Jan 2027 01:05:43 +0000"
+      },
+      {
+        "source": "블록미디어",
+        "title": "[속보] 美 민주당 일각, “트럼프 탄핵해야” 슈머 상원의원 “전쟁 즉시 끝내야, 헌법적 수단 총동원”",
+        "url": "https://www.blockmedia.co.kr/archives/1186103?utm_source=general&utm_medium=rss",
+        "published": "Sat, 02 Jan 2027 00:57:54 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Where crypto’s biggest predictions went wrong in 2026",
+        "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 17:13:39 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+        "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 16:14:13 +0000"
+      },
+      {
+        "source": "Cointelegraph",
+        "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+        "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 01 Jan 2027 13:33:03 +0000"
+      }
+    ],
+    "realestate": [
+      {
+        "source": "매일경제 부동산",
+        "title": "구로구 럭키 59.98㎡ 6억9천만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247951",
+        "published": "Sat, 02 Jan 2027 09:39:30 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "강서구 등촌동 우성 66.9㎡ 8억 6300만원 거래… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247950",
+        "published": "Sat, 02 Jan 2027 09:39:30 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "강동구 천호동삼성아파트 114.65㎡ 14억 8500만원 거래…최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247954",
+        "published": "Sat, 02 Jan 2027 09:39:30 +09:00"
+      },
+      {
+        "source": "매일경제 부동산",
+        "title": "구로구 신도림태영타운 59.88㎡ 13억 6천만원… 최근 3년 신고가 [MAI부동산]",
+        "url": "https://www.mk.co.kr/news/realestate/12247952",
+        "published": "Sat, 02 Jan 2027 09:39:30 +09:00"
+      }
+    ]
+  }
+}
